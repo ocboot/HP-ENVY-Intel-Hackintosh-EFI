@@ -1,0 +1,50 @@
+{
+  "repo": "HP-ENVY-Intel-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "HP ENVY Intel",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for HP ENVY Intel (4 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "hp",
+    "envy"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/HP/ENVY/ENVY 15-ae RMN TPN C122",
+      "slug": "hp-envy-15-ae-rmn-tpn-c122-efi",
+      "title_en": "HP ENVY 15-ae RMN TPN C122",
+      "folder": "HP-ENVY-15-ae-RMN-TPN-C122",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/ENVY/ENVY 17-j TouchSmart TS-17-j173cl",
+      "slug": "hp-envy-17-j-touchsmart-ts-17-j173cl-efi",
+      "title_en": "HP ENVY 17-j TouchSmart TS-17-j173cl",
+      "folder": "HP-ENVY-17-j-TouchSmart-TS-17-j173cl",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/ENVY/ENVY Laptop 13-aq0xxx",
+      "slug": "hp-envy-laptop-13-aq0xxx-efi",
+      "title_en": "HP ENVY Laptop 13-aq0xxx",
+      "folder": "HP-ENVY-Laptop-13-aq0xxx",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/HP/ENVY/ENVY x360 Convertible 15-bp1xx",
+      "slug": "hp-envy-x360-convertible-15-bp1xx-efi",
+      "title_en": "HP ENVY x360 Convertible 15-bp1xx",
+      "folder": "HP-ENVY-x360-Convertible-15-bp1xx",
+      "version": "1.0.8"
+    }
+  ]
+}
