@@ -17,10 +17,10 @@
 
 ## Supported Models
 
-- **HP ENVY 15-ae RMN TPN C122** — [EFI Download](https://github.com/ocboot/HP-ENVY-Intel-Hackintosh-EFI/releases/download/latest/HP-ENVY-15-ae-RMN-TPN-C122-EFI.7z) · [Details](https://ocboot.com/hp-envy-15-ae-rmn-tpn-c122-efi/)
-- **HP ENVY 17-j TouchSmart TS-17-j173cl** — [EFI Download](https://github.com/ocboot/HP-ENVY-Intel-Hackintosh-EFI/releases/download/latest/HP-ENVY-17-j-TouchSmart-TS-17-j173cl-EFI.7z) · [Details](https://ocboot.com/hp-envy-17-j-touchsmart-ts-17-j173cl-efi/)
-- **HP ENVY Laptop 13-aq0xxx** — [EFI Download](https://github.com/ocboot/HP-ENVY-Intel-Hackintosh-EFI/releases/download/latest/HP-ENVY-Laptop-13-aq0xxx-EFI.7z) · [Details](https://ocboot.com/hp-envy-laptop-13-aq0xxx-efi/)
-- **HP ENVY x360 Convertible 15-bp1xx** — [EFI Download](https://github.com/ocboot/HP-ENVY-Intel-Hackintosh-EFI/releases/download/latest/HP-ENVY-x360-Convertible-15-bp1xx-EFI.7z) · [Details](https://ocboot.com/hp-envy-x360-convertible-15-bp1xx-efi/)
+- **HP ENVY 15-ae RMN TPN C122** — [EFI Download](https://github.com/ocboot/HP-ENVY-Intel-Hackintosh-EFI/releases/download/latest/HP-ENVY-15-ae-RMN-TPN-C122-EFI.7z) · [Details](https://ocboot.com/hp-envy-15-ae-rmn-tpn-c122-hackintosh-efi/)
+- **HP ENVY 17-j TouchSmart TS-17-j173cl** — [EFI Download](https://github.com/ocboot/HP-ENVY-Intel-Hackintosh-EFI/releases/download/latest/HP-ENVY-17-j-TouchSmart-TS-17-j173cl-EFI.7z) · [Details](https://ocboot.com/hp-envy-17-j-touchsmart-ts-17-j173cl-hackintosh-efi/)
+- **HP ENVY Laptop 13-aq0xxx** — [EFI Download](https://github.com/ocboot/HP-ENVY-Intel-Hackintosh-EFI/releases/download/latest/HP-ENVY-Laptop-13-aq0xxx-EFI.7z) · [Details](https://ocboot.com/hp-envy-laptop-13-aq0xxx-hackintosh-efi/)
+- **HP ENVY x360 Convertible 15-bp1xx** — [EFI Download](https://github.com/ocboot/HP-ENVY-Intel-Hackintosh-EFI/releases/download/latest/HP-ENVY-x360-Convertible-15-bp1xx-EFI.7z) · [Details](https://ocboot.com/hp-envy-x360-convertible-15-bp1xx-hackintosh-efi/)
 
 ## Installation Guide
 
